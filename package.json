@@ -1,0 +1,11 @@
+{
+  "name": "profile-showcase",
+  "private": true,
+  "scripts": {
+    "build:web": "npm install --prefix frontend && npm run build --prefix frontend",
+    "dev:web": "npm run dev --prefix frontend",
+    "dev:api": "py -3 -m uvicorn backend.app.main:app --reload --host 0.0.0.0 --port 8000",
+    "db:up": "docker compose up -d db",
+    "stack:up": "docker compose up --build"
+  }
+}

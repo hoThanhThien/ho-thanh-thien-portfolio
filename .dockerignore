@@ -1,0 +1,17 @@
+.git
+.gitignore
+node_modules
+frontend/node_modules
+frontend/dist
+frontend/.vite
+frontend/*.tsbuildinfo
+backend/__pycache__
+backend/.pytest_cache
+backend/uploads
+**/__pycache__
+**/*.pyc
+*.tsbuildinfo
+data
+.env
+frontend/.env
+backend/.env

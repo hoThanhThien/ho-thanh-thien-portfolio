@@ -1,0 +1,182 @@
+{
+  "identity": {
+    "name": "Hồ Thành Thiện",
+    "displayRole": "Creative Fullstack Developer",
+    "role": "Fullstack Developer",
+    "location": "Ho Chi Minh City, Vietnam",
+    "email": "hothanhthien119@gmail.com",
+    "phone": "0375227764",
+    "github": "https://github.com/hoThanhThien",
+    "headline": "I build modern, scalable and premium digital experiences.",
+    "objective": "Aspiring Fullstack Developer with hands-on experience in building web applications through academic and personal projects. Familiar with frontend development using ReactJS, HTML, CSS, and modern JavaScript, as well as backend development with Python FastAPI and Java Spring Boot RESTful APIs. So far, I have focused on strengthening my understanding of fullstack architecture, database fundamentals, and clean coding practices. I am eager to learn in a real-world development environment, collaborate with experienced engineers, and contribute to high-quality products while continuously improving my technical skills.",
+    "heroQuote": "Code with clarity. Build with taste. Ship with intent.",
+    "availability": "Open to internships, junior fullstack roles, and ambitious product collaborations.",
+    "avatar": {
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Portrait placeholder for Hồ Thành Thiện"
+    },
+    "resumeUrl": "/cv/ho-thanh-thien-cv.pdf",
+    "socialLinks": [
+      { "label": "GitHub", "href": "https://github.com/hoThanhThien" },
+      { "label": "Email", "href": "mailto:hothanhthien119@gmail.com" },
+      { "label": "Phone", "href": "tel:0375227764" }
+    ]
+  },
+  "metrics": [
+    { "value": "02", "label": "featured projects" },
+    { "value": "3.53", "label": "current GPA" },
+    { "value": "2025", "label": "award-winning design milestone" },
+    { "value": "01", "label": "active GDSC community" }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "ReactJS",
+        "Hooks",
+        "JSX",
+        "Virtual DOM",
+        "React Router",
+        "SPA Architecture",
+        "Responsive UI/UX",
+        "Component Reusability",
+        "React Query",
+        "Context API",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Python FastAPI",
+        "Django",
+        "Java Spring Boot",
+        "Spring Web",
+        "Spring Security",
+        "Spring Data JPA",
+        "RESTful APIs"
+      ]
+    },
+    {
+      "category": "Authentication",
+      "items": ["JWT", "OTP Authentication"]
+    },
+    {
+      "category": "API & Integration",
+      "items": ["REST API", "GraphQL", "Payment Integration", "MoMo", "PayPal"]
+    },
+    {
+      "category": "Database",
+      "items": ["MySQL", "SQL Server", "PostgreSQL"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "Docker", "Firebase", "AWS", "CI/CD", "Agile/Scrum"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Second Prize in Faculty/Institute Logo Design Competition 2025",
+      "description": "Designed a competition-winning logo concept that stood out for originality, visual clarity, and strong narrative direction.",
+      "highlights": [
+        "Designed a competition-winning logo concept",
+        "Strong creativity and visual communication skills",
+        "Team collaboration and iterative problem-solving"
+      ],
+      "year": "2025",
+      "rank": "Second Prize",
+      "accent": "gold"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "caro-game-online",
+      "name": "Caro Game Online",
+      "period": "06/2025 - 10/2025",
+      "description": "Developed a web-based Caro (Gomoku) game with interactive UI and real-time gameplay logic.",
+      "features": [
+        "Real-time gameplay",
+        "Socket communication",
+        "Responsive design",
+        "Smooth UI interaction",
+        "Multiplayer support",
+        "Optimized rendering performance"
+      ],
+      "techStack": [
+        "ReactJS",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Python FastAPI",
+        "Socket.io"
+      ],
+      "demoUrl": "https://caro-game-2025.fly.dev/",
+      "githubUrl": "https://github.com/hoThanhThien",
+      "previewImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80",
+      "style": "game"
+    },
+    {
+      "slug": "laundry-management-system",
+      "name": "Laundry Management System",
+      "period": "01/2025 - 05/2025",
+      "description": "Developed a web-based laundry management system to manage orders, customers, services, and payment workflows.",
+      "features": [
+        "Order lifecycle management",
+        "Real-time status updates",
+        "RBAC authentication",
+        "Admin & Staff dashboard",
+        "API optimization",
+        "Pagination",
+        "Error handling",
+        "Secure JWT authentication"
+      ],
+      "techStack": [
+        "NextJS",
+        "Spring Boot",
+        "RESTful APIs",
+        "JWT Authentication",
+        "OTP"
+      ],
+      "demoUrl": "",
+      "githubUrl": "https://github.com/hoThanhThien/LT_JAVA_010412213603",
+      "previewImage": "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1600&q=80",
+      "style": "enterprise"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Transport Ho Chi Minh City",
+      "degree": "Bachelor's Degree in Information Technology",
+      "period": "09/2023 - Present",
+      "gpa": "3.53",
+      "extra": "Member of Google Developer Student Club University of Transport Ho Chi Minh City"
+    }
+  ],
+  "experiences": [
+    {
+      "period": "2025 - Present",
+      "role": "Aspiring Fullstack Developer",
+      "company": "Academic & Personal Projects",
+      "summary": "Focused on translating academic knowledge into polished fullstack products with modern frontend architecture, backend APIs, and production-minded workflows."
+    }
+  ],
+  "seo": {
+    "title": "Hồ Thành Thiện | Creative Fullstack Developer",
+    "description": "Modern cinematic portfolio of Hồ Thành Thiện, a fullstack developer building premium digital experiences with React, FastAPI, Spring Boot, and scalable system design.",
+    "keywords": [
+      "Hồ Thành Thiện",
+      "Fullstack Developer",
+      "ReactJS",
+      "FastAPI",
+      "Spring Boot",
+      "Portfolio"
+    ]
+  },
+  "adminSeed": {
+    "email": "admin@hothanhthien.dev",
+    "password": "Admin@123456",
+    "role": "admin"
+  }
+}
